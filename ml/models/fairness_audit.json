@@ -1,0 +1,147 @@
+{
+  "overall_performance": {
+    "accuracy": 0.7393,
+    "f1_score": 0.8389,
+    "overall_selection_rate": 0.9093
+  },
+  "attribute_audits": {
+    "gender": {
+      "attribute": "gender",
+      "groups": {
+        "Female": {
+          "count": 795,
+          "selection_rate": 0.9094,
+          "true_positive_rate": 0.9566,
+          "false_positive_rate": 0.8017
+        },
+        "Male": {
+          "count": 668,
+          "selection_rate": 0.9087,
+          "true_positive_rate": 0.9603,
+          "false_positive_rate": 0.7778
+        },
+        "Non-Binary": {
+          "count": 37,
+          "selection_rate": 0.9189,
+          "true_positive_rate": 0.9355,
+          "false_positive_rate": 0.8333
+        }
+      },
+      "demographic_parity_difference": 0.0102,
+      "equal_opportunity_difference": 0.0248,
+      "disparate_impact_ratio": 0.9889,
+      "passes_80_rule": true
+    },
+    "region": {
+      "attribute": "region",
+      "groups": {
+        "Urban": {
+          "count": 699,
+          "selection_rate": 0.9013,
+          "true_positive_rate": 0.9544,
+          "false_positive_rate": 0.7641
+        },
+        "Rural": {
+          "count": 287,
+          "selection_rate": 0.9059,
+          "true_positive_rate": 0.9683,
+          "false_positive_rate": 0.7857
+        },
+        "Peri-Urban": {
+          "count": 514,
+          "selection_rate": 0.9222,
+          "true_positive_rate": 0.9568,
+          "false_positive_rate": 0.8333
+        }
+      },
+      "demographic_parity_difference": 0.0209,
+      "equal_opportunity_difference": 0.0139,
+      "disparate_impact_ratio": 0.9773,
+      "passes_80_rule": true
+    },
+    "income_bracket": {
+      "attribute": "income_bracket",
+      "groups": {
+        "Middle": {
+          "count": 267,
+          "selection_rate": 0.985,
+          "true_positive_rate": 0.9956,
+          "false_positive_rate": 0.9286
+        },
+        "Low": {
+          "count": 388,
+          "selection_rate": 0.7964,
+          "true_positive_rate": 0.8992,
+          "false_positive_rate": 0.6333
+        },
+        "Lower-Middle": {
+          "count": 845,
+          "selection_rate": 0.9373,
+          "true_positive_rate": 0.9667,
+          "false_positive_rate": 0.8653
+        }
+      },
+      "demographic_parity_difference": 0.1886,
+      "equal_opportunity_difference": 0.0964,
+      "disparate_impact_ratio": 0.8085,
+      "passes_80_rule": true
+    }
+  },
+  "mitigation_experiment_gender": {
+    "constraint": "equalized_odds",
+    "before_mitigation": {
+      "attribute": "gender",
+      "groups": {
+        "Female": {
+          "count": 795,
+          "selection_rate": 0.9094,
+          "true_positive_rate": 0.9566,
+          "false_positive_rate": 0.8017
+        },
+        "Male": {
+          "count": 668,
+          "selection_rate": 0.9087,
+          "true_positive_rate": 0.9603,
+          "false_positive_rate": 0.7778
+        },
+        "Non-Binary": {
+          "count": 37,
+          "selection_rate": 0.9189,
+          "true_positive_rate": 0.9355,
+          "false_positive_rate": 0.8333
+        }
+      },
+      "demographic_parity_difference": 0.0102,
+      "equal_opportunity_difference": 0.0248,
+      "disparate_impact_ratio": 0.9889,
+      "passes_80_rule": true
+    },
+    "after_mitigation": {
+      "attribute": "gender",
+      "groups": {
+        "Male": {
+          "count": 1343,
+          "selection_rate": 0.9337,
+          "true_positive_rate": 0.9698,
+          "false_positive_rate": 0.8438
+        },
+        "Female": {
+          "count": 1587,
+          "selection_rate": 0.949,
+          "true_positive_rate": 0.9829,
+          "false_positive_rate": 0.8689
+        },
+        "Non-Binary": {
+          "count": 70,
+          "selection_rate": 0.8714,
+          "true_positive_rate": 0.8868,
+          "false_positive_rate": 0.8235
+        }
+      },
+      "demographic_parity_difference": 0.0776,
+      "equal_opportunity_difference": 0.0961,
+      "disparate_impact_ratio": 0.9182,
+      "passes_80_rule": true
+    }
+  }
+}

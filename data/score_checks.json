@@ -1,0 +1,183 @@
+{
+  "users": {
+    "9999999999": {
+      "name": "Test User",
+      "phone": "9999999999",
+      "email": "test@test.com",
+      "pin_hash": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+      "registered_at": "2026-08-20T07:09:30.851432Z"
+    },
+    "8299819711": {
+      "name": "Ashutosh Verma",
+      "phone": "8299819711",
+      "email": "ashutosh.verma1132@gmail.com",
+      "pin_hash": "a6d8cada5c782341ea1cae0b9b2ba9ff257859940491df64784810fc35970a4f",
+      "registered_at": "2026-08-20T07:12:36.817205Z"
+    },
+    "4616514915": {
+      "name": "Ashutosh Verma",
+      "phone": "4616514915",
+      "email": "dhvdhb@gmail.com",
+      "pin_hash": "472bbe83616e93d3c09a79103ae47d8f71e3d35a966d6e8b22f743218d04171d",
+      "registered_at": "2026-09-19T06:16:20.416702Z"
+    }
+  },
+  "checks": [
+    {
+      "id": "CHK_00001",
+      "phone": "9999999999",
+      "name": "Test User",
+      "email": "test@test.com",
+      "applicant_id": null,
+      "creditbridge_score": 742,
+      "risk_category": "Low Risk",
+      "repayment_probability": 0.87,
+      "documents_count": 2,
+      "checked_at": "2026-08-20T07:10:48.341597Z"
+    },
+    {
+      "id": "CHK_00002",
+      "phone": "8299819711",
+      "name": "Ashutosh Verma",
+      "email": "ashutosh.verma1132@gmail.com",
+      "applicant_id": null,
+      "creditbridge_score": 881,
+      "risk_category": "Low Risk",
+      "repayment_probability": 0.9676,
+      "documents_count": 3,
+      "checked_at": "2026-08-20T07:12:55.515598Z"
+    },
+    {
+      "id": "CHK_00003",
+      "phone": "8299819711",
+      "name": "Ashutosh Verma",
+      "email": "ashutosh.verma1132@gmail.com",
+      "applicant_id": null,
+      "creditbridge_score": 881,
+      "risk_category": "Low Risk",
+      "repayment_probability": 0.9676,
+      "documents_count": 3,
+      "checked_at": "2026-08-20T07:12:55.554373Z"
+    },
+    {
+      "id": "CHK_00004",
+      "phone": "4616514915",
+      "name": "Ashutosh Verma",
+      "email": "dhvdhb@gmail.com",
+      "applicant_id": null,
+      "creditbridge_score": 881,
+      "risk_category": "Low Risk",
+      "repayment_probability": 0.9676,
+      "documents_count": 3,
+      "checked_at": "2026-09-19T06:17:46.919820Z"
+    },
+    {
+      "id": "CHK_00005",
+      "phone": "4616514915",
+      "name": "Ashutosh Verma",
+      "email": "dhvdhb@gmail.com",
+      "applicant_id": null,
+      "creditbridge_score": 881,
+      "risk_category": "Low Risk",
+      "repayment_probability": 0.9676,
+      "documents_count": 3,
+      "checked_at": "2026-09-19T06:17:46.962679Z"
+    },
+    {
+      "id": "CHK_00006",
+      "phone": "4616514915",
+      "name": "Ashutosh Verma",
+      "email": "dhvdhb@gmail.com",
+      "applicant_id": null,
+      "creditbridge_score": 881,
+      "risk_category": "Low Risk",
+      "repayment_probability": 0.9676,
+      "documents_count": 3,
+      "checked_at": "2026-09-19T06:22:33.450812Z"
+    },
+    {
+      "id": "CHK_00007",
+      "phone": "4616514915",
+      "name": "Ashutosh Verma",
+      "email": "dhvdhb@gmail.com",
+      "applicant_id": null,
+      "creditbridge_score": 881,
+      "risk_category": "Low Risk",
+      "repayment_probability": 0.9676,
+      "documents_count": 3,
+      "checked_at": "2026-09-19T06:22:33.473873Z"
+    },
+    {
+      "id": "CHK_00008",
+      "phone": "4616514915",
+      "name": "Ashutosh Verma",
+      "email": "dhvdhb@gmail.com",
+      "applicant_id": null,
+      "creditbridge_score": 881,
+      "risk_category": "Low Risk",
+      "repayment_probability": 0.9676,
+      "documents_count": 3,
+      "checked_at": "2026-09-19T06:32:32.225244Z"
+    },
+    {
+      "id": "CHK_00009",
+      "phone": "4616514915",
+      "name": "Ashutosh Verma",
+      "email": "dhvdhb@gmail.com",
+      "applicant_id": null,
+      "creditbridge_score": 881,
+      "risk_category": "Low Risk",
+      "repayment_probability": 0.9676,
+      "documents_count": 3,
+      "checked_at": "2026-09-19T06:32:32.241873Z"
+    },
+    {
+      "id": "CHK_00010",
+      "phone": "8299819711",
+      "name": "Ashutosh Verma",
+      "email": "ashutosh.verma1132@gmail.com",
+      "applicant_id": null,
+      "creditbridge_score": 881,
+      "risk_category": "Low Risk",
+      "repayment_probability": 0.9676,
+      "documents_count": 3,
+      "checked_at": "2026-11-26T13:43:02.637004Z"
+    },
+    {
+      "id": "CHK_00011",
+      "phone": "8299819711",
+      "name": "Ashutosh Verma",
+      "email": "ashutosh.verma1132@gmail.com",
+      "applicant_id": null,
+      "creditbridge_score": 881,
+      "risk_category": "Low Risk",
+      "repayment_probability": 0.9676,
+      "documents_count": 3,
+      "checked_at": "2026-11-26T13:43:02.677826Z"
+    },
+    {
+      "id": "CHK_00012",
+      "phone": "8299819711",
+      "name": "Ashutosh Verma",
+      "email": "ashutosh.verma1132@gmail.com",
+      "applicant_id": null,
+      "creditbridge_score": 881,
+      "risk_category": "Low Risk",
+      "repayment_probability": 0.9676,
+      "documents_count": 3,
+      "checked_at": "2026-11-26T14:31:34.681934Z"
+    },
+    {
+      "id": "CHK_00013",
+      "phone": "8299819711",
+      "name": "Ashutosh Verma",
+      "email": "ashutosh.verma1132@gmail.com",
+      "applicant_id": null,
+      "creditbridge_score": 881,
+      "risk_category": "Low Risk",
+      "repayment_probability": 0.9676,
+      "documents_count": 3,
+      "checked_at": "2026-11-26T14:31:34.702088Z"
+    }
+  ]
+}
